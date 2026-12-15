@@ -97,7 +97,7 @@
       name: 'Neutral',
       swatch: 'linear-gradient(135deg,#e0a83c,#8a5a12)',
       factionText: 'NEUTRE',
-      factionLabel: { x: 100, y: 665, w: 300, h: 60, maxSize: 60, minSize:60, weight: 'normal', family: UNICORN, outline: { color: 'rgba(250,0,0,.8)', width: 3 }, align: 'left' },
+      factionLabel: { x: 100, y: 665, w: 300, h: 60, maxSize: 60, minSize:60, weight: 'normal', family: UNICORN, outline: { color: 'rgba(0,0,0,.8)', width: 3 }, align: 'left' },
       defaultVictory: '',
       lockVictory: false,
       colors: {
